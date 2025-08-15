@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Medical Code Prefix Matcher</title>
+  <style>
+    body {
+        font-family: Arial, sans-serif;
+        padding: 20px;
+        margin: 0;
+        background-color: #f9f9f9;
+    }
+
+    h1, h2 {
+        text-align: center;
+    }
+
+    .container {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+        justify-content: center;
+    }
+
+    .input-block {
+        flex: 1 1 300px;
+        min-width: 280px;
+        max-width: 500px;
+        display: flex;
+        flex-direction: column;
+    }
+
+    label {
+        margin-bottom: 5px;
+        font-weight: bold;
+    }
+
+    input[type="file"],
+    textarea {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 10px;
+        font-size: 14px;
+        margin-bottom: 15px;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+    }
+
+    button {
+        display: block;
+        margin: 20px auto;
+        padding: 12px 25px;
+        font-size: 16px;
+        background-color: #4285f4;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        transition: background 0.3s;
+    }
+
+    button:hover {
+        background-color: #306fc9;
+    }
+
+    pre {
+        background: #ffffff;
+        padding: 15px;
+        border: 1px solid #ccc;
+        overflow-x: auto;
+        max-width: 100%;
+        white-space: pre-wrap;
+        word-wrap: break-word;
+    }
+
+    @media (max-width: 768px) {
+        body {
+            padding: 10px;
+        }
+
+        .container {
+            flex-direction: column;
+            align-items: stretch;
+        }
+
+        button {
+            width: 100%;
+        }
+    }
+</style>
+
+</head>
+<body>
+  <h1>Medical Code Prefix Matcher</h1>
+
+  <div class="input-block">
+    <label for="patientFile">Upload Patient File (.txt or .csv):</label>
+    <input type="file" id="patientFile" accept=".txt,.csv">
+    <label for="patients">Patient Codes:</label>
+    <textarea id="patients" rows="6" placeholder="Enter one patient code per line"></textarea>
+  </div>
+
+  <div class="input-block">
+    <label for="medicineFile">Upload Medicine File (.txt or .csv):</label>
+    <input type="file" id="medicineFile" accept=".txt,.csv">
+    <label for="medicines">Medicine Codes:</label>
+    <textarea id="medicines" rows="6" placeholder="Enter one medicine code per line"></textarea>
+  </div>
+
+  <button onclick="matchCodes()">Match</button>
+  <button id="downloadBtn">Download Results</button>
+
+
+  <h2>Results:</h2>
+  <div id="output" style="white-space: pre-wrap; background: #f4f4f4; padding: 15px; border: 1px solid #ccc;"></div>
+
+
+  <script src="script.js"></script>
+</body>
+</html>

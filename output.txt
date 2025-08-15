@@ -1,0 +1,14 @@
+=== Matching Results ===
+
+For Patient: IND-DIAB-A1
+→ Recommended: IND-DIAB-TAB1 (Match: IND-DIAB-)
+→ Match Percentage: 81.82%
+
+For Patient: USA-CANCER-B2
+→ Recommended: USA-CANCER-INJ (Match: USA-CANCER-)
+→ Match Percentage: 84.62%
+
+For Patient: UK-CARDIO-C3
+→ Recommended: UK-CARDIO-PILL3 (Match: UK-CARDIO-)
+→ Match Percentage: 83.33%
+

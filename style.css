@@ -1,0 +1,80 @@
+/* Base Styling */
+body {
+  font-family: Arial, sans-serif;
+  background: #f6f9fc;
+  margin: 0;
+  padding: 2rem;
+  color: #333;
+}
+
+h1, h2 {
+  color: #2c3e50;
+}
+
+label {
+  font-weight: bold;
+  display: block;
+  margin: 0.5rem 0 0.2rem;
+}
+
+textarea {
+  width: 100%;
+  max-width: 500px;
+  padding: 0.7rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  box-sizing: border-box;
+}
+
+button {
+  margin-top: 1rem;
+  padding: 0.6rem 1.5rem;
+  font-size: 1rem;
+  background-color: #3498db;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #2980b9;
+}
+
+#output {
+  margin-top: 1.5rem;
+  background-color: #fff;
+  padding: 1rem;
+  border: 1px dashed #999;
+  white-space: pre-wrap;
+  max-width: 600px;
+}
+
+/* Flex Layout for Inputs */
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.input-block {
+  flex: 1 1 300px;
+  min-width: 280px;
+}
+
+/* Responsive Tweaks */
+@media (max-width: 600px) {
+  body {
+    padding: 1rem;
+  }
+
+  textarea {
+    font-size: 0.95rem;
+  }
+
+  button {
+    width: 100%;
+  }
+}
